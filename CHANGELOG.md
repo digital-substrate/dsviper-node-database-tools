@@ -13,8 +13,8 @@
 
 ### Changed
 
-- **Requires `@digitalsubstrate/dsviper` >= 1.2.16,** the release whose declarations the
-  package is typed against — the first to name the Commit opcodes `CommitOpcode*`. Since 1.2.13
+- **Requires `@digitalsubstrate/dsviper` >= 1.2.20,** which loads a commit faster. The package
+  already needed 1.2.16, the first to name the Commit opcodes `CommitOpcode*`. Since 1.2.13
   the binding returns id sets as `ValueSet`, and before it two source-map spans were wrong: a
   documented field's type span started at its doc comment, so a `retypeField` deleted the
   comment, and a `key<X>` occurrence's span started at the concept name, so `transformType`

@@ -8,7 +8,7 @@
 // assertion these tests rest on (definitionsMigrate raises on mismatch).
 //
 // The tool needs the parser's DSMSourceMap by-product (dsviper >= 1.2.6), and the spans it edits at
-// are exact from dsviper >= 1.2.13, the shipped floor. The whole suite still live-probes the
+// are exact from dsviper >= 1.2.13, below the shipped floor. The whole suite still live-probes the
 // installed binding and skips cleanly where the source-map surface is absent.
 
 import { describe, it } from 'node:test';
